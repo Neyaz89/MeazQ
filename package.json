@@ -1,0 +1,10 @@
+{
+  "name": "meaz-app-links",
+  "version": "1.0.0",
+  "description": "Meaz App Links - Android Deep Linking",
+  "private": true,
+  "scripts": {
+    "deploy": "vercel --prod",
+    "dev": "vercel dev"
+  }
+}

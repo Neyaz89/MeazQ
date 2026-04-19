@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.meaz.app",
+    "sha256_cert_fingerprints": [
+      "642D820DB88EFE40C1B892657A9CD67FF4DE5F06D224BAC38514908F5E9C441E"
+    ]
+  }
+}]
